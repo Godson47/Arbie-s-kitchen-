@@ -7,7 +7,7 @@ type Product={id:string;name:string;category:string;description:string;price:num
 type Order={id:string;customer_name:string;phone:string;email:string|null;order_type:string;details:string;delivery_address:string|null;status:string;created_at:string};
 type Message={id:string;product_id:string|null;visitor_name:string;visitor_email:string|null;visitor_phone:string|null;message:string;admin_reply:string|null;status:string;created_at:string};
 type Review={id:string;product_id:string;reviewer_name:string;rating:number;review_text:string;approved:boolean};
-type Media={id:string;title:string;caption:string;media_type:string;media_url:string|null;body:string|null;featured:boolean};
+type Media={id:string;title:string;caption:string;media_type:string;media_url:string|null;body:string|null;featured:boolean;created_at:string};
 const tabs=[["overview","Overview"],["products","Products"],["orders","Orders"],["messages","Messages"],["reviews","Reviews"],["media","Kitchen media"]] as const;
 export default function Admin(){const router=useRouter();const [user,setUser]=useState<any>(null),[checking,setChecking]=useState(true),[tab,setTab]=useState("overview"),[notice,setNotice]=useState(""),[busy,setBusy]=useState(false);
 const [products,setProducts]=useState<Product[]>([]),[orders,setOrders]=useState<Order[]>([]),[messages,setMessages]=useState<Message[]>([]),[reviews,setReviews]=useState<Review[]>([]),[media,setMedia]=useState<Media[]>([]);
