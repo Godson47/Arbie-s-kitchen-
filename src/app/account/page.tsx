@@ -1,6 +1,6 @@
 "use client";
 import {useEffect,useState} from "react";
-import {ChefHat,ArrowLeft,LogOut,UserRound,ClipboardList} from "lucide-react";
+import {ArrowLeft,LogOut,UserRound,ClipboardList} from "lucide-react";
 import {supabase} from "@/lib/supabase";
 type Order={id:string;order_type:string;details:string;status:string;created_at:string};
 export default function Account(){const [sessionUser,setSessionUser]=useState<any>(null),[loading,setLoading]=useState(true),[mode,setMode]=useState<"signin"|"signup">("signin"),[notice,setNotice]=useState(""),[busy,setBusy]=useState(false),[orders,setOrders]=useState<Order[]>([]),[profile,setProfile]=useState({full_name:"",phone:"",preferences:""});
